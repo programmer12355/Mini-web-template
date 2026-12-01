@@ -1,0 +1,9 @@
+.heading{
+    display: flex;
+    justify-content: center;
+}
+.image1{
+    float: right; 
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
